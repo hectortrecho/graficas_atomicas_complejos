@@ -1,0 +1,27 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797040345.364881    2727 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+TensorFlow connection successful.
+No input file detected, reading arguments from commandline.
+molSimplify is starting!
+
+************************************************************
+******** Welcome to molSimplify! Let's get started. ********
+************************************************************
+
+
+Checking input...
+WARNING: No or unknown coordination geometry specified. Defining coordination geometry based on found coordination number: octahedral
+Traceback (most recent call last):
+  File "/home/deb-trecho/miniconda3/envs/qc/bin/molsimplify", line 8, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/deb-trecho/miniconda3/envs/qc/lib/python3.11/site-packages/molSimplify/__main__.py", line 553, in main
+    run_legacy(legacy_args)
+  File "/home/deb-trecho/miniconda3/envs/qc/lib/python3.11/site-packages/molSimplify/__main__.py", line 126, in run_legacy
+    startgen(legacy_args, False)
+  File "/home/deb-trecho/miniconda3/envs/qc/lib/python3.11/site-packages/molSimplify/Scripts/generator.py", line 159, in startgen
+    emsg = checkinput(args)
+           ^^^^^^^^^^^^^^^^
+  File "/home/deb-trecho/miniconda3/envs/qc/lib/python3.11/site-packages/molSimplify/Scripts/inparse.py", line 181, in checkinput
+    raise ValueError(f'args.coord {args.coord} mismatch with number of ligand connections ({toccs}), based on ligocc and their denticity.')
+ValueError: args.coord 6 mismatch with number of ligand connections (7), based on ligocc and their denticity.
